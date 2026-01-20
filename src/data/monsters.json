@@ -1,0 +1,410 @@
+[
+  {
+    "Name": "Emmanuel Baguette Macron",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 57,
+    "MaxPv": 57,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Napoléon Fromage",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 63,
+    "MaxPv": 63,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Jean-Claude Croissant",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 49,
+    "MaxPv": 49,
+    "AttackPower": 10
+  },
+  {
+    "Name": "LePâtéSurprise",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 72,
+    "MaxPv": 72,
+    "AttackPower": 18
+  },
+  {
+    "Name": "François Baguettine",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 55,
+    "MaxPv": 55,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Camembert Invincible",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 60,
+    "MaxPv": 60,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Eiffel Dévastateur",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 50,
+    "MaxPv": 50,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Vin Rouge Splash",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 67,
+    "MaxPv": 67,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Escargot Ninja",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 53,
+    "MaxPv": 53,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Baguettonator",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 48,
+    "MaxPv": 48,
+    "AttackPower": 10
+  },
+  {
+    "Name": "Monsieur Fromage",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 61,
+    "MaxPv": 61,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Citronade Royale",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 59,
+    "MaxPv": 59,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Croque-Macron",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 70,
+    "MaxPv": 70,
+    "AttackPower": 17
+  },
+  {
+    "Name": "Benoît Le Splash",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 54,
+    "MaxPv": 54,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Lardon des Champs",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 62,
+    "MaxPv": 62,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Paté de Feu",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 65,
+    "MaxPv": 65,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Moulin à Blou",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 58,
+    "MaxPv": 58,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Fromagix le Terrible",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 51,
+    "MaxPv": 51,
+    "AttackPower": 10
+  },
+  {
+    "Name": "Baguettacle Mortel",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 66,
+    "MaxPv": 66,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Vinodé Suprême",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 69,
+    "MaxPv": 69,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Escarglow Maléfique",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 56,
+    "MaxPv": 56,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Camembertix Le Grand",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 52,
+    "MaxPv": 52,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Napoléonade Funeste",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 64,
+    "MaxPv": 64,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Patissourire Fatal",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 60,
+    "MaxPv": 60,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Baguettrix Sauvage",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 55,
+    "MaxPv": 55,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Château Splashy",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 63,
+    "MaxPv": 63,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Fromagron Délicieux",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 57,
+    "MaxPv": 57,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Éclairon Le Terrifiant",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 68,
+    "MaxPv": 68,
+    "AttackPower": 17
+  },
+  {
+    "Name": "Vinoré du Sud",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 59,
+    "MaxPv": 59,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Lardinois Éternel",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 61,
+    "MaxPv": 61,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Baguettron Le Magnifique",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 54,
+    "MaxPv": 54,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Fromagelot Impérial",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 66,
+    "MaxPv": 66,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Patatouille Royale",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 53,
+    "MaxPv": 53,
+    "AttackPower": 10
+  },
+  {
+    "Name": "Croissantho Sublime",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 69,
+    "MaxPv": 69,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Macaronade Fatal",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 56,
+    "MaxPv": 56,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Escarglisse Diabolique",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 58,
+    "MaxPv": 58,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Eiffelor Imposant",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 62,
+    "MaxPv": 62,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Brieton Mystique",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 64,
+    "MaxPv": 64,
+    "AttackPower": 15
+  },
+  {
+    "Name": "Bourgulon Fromagé",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 55,
+    "MaxPv": 55,
+    "AttackPower": 12
+  },
+  {
+    "Name": "PantofeuX Sanguin",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 61,
+    "MaxPv": 61,
+    "AttackPower": 13
+  },
+  {
+    "Name": "ViveLeCroque Suprême",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 59,
+    "MaxPv": 59,
+    "AttackPower": 14
+  },
+  {
+    "Name": "Citronator Fatidique",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 52,
+    "MaxPv": 52,
+    "AttackPower": 10
+  },
+  {
+    "Name": "Croqueur Maléfique",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 67,
+    "MaxPv": 67,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Benoît Splashy Funeste",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 53,
+    "MaxPv": 53,
+    "AttackPower": 11
+  },
+  {
+    "Name": "Lardivert Démoniaque",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 60,
+    "MaxPv": 60,
+    "AttackPower": 13
+  },
+  {
+    "Name": "Patéflare Suprême",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 65,
+    "MaxPv": 65,
+    "AttackPower": 15
+  },
+  {
+    "Name": "MoulinBlouX Maléfique",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 57,
+    "MaxPv": 57,
+    "AttackPower": 12
+  },
+  {
+    "Name": "Fromagixor du Chaos",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 51,
+    "MaxPv": 51,
+    "AttackPower": 10
+  },
+  {
+    "Name": "Baguettronic Extrême",
+    "Type": "fire",
+    "Weakness": "water",
+    "Pv": 66,
+    "MaxPv": 66,
+    "AttackPower": 15
+  },
+  {
+    "Name": "VinodéX Terrifiant",
+    "Type": "water",
+    "Weakness": "plant",
+    "Pv": 69,
+    "MaxPv": 69,
+    "AttackPower": 16
+  },
+  {
+    "Name": "Escarglowy Fatal",
+    "Type": "plant",
+    "Weakness": "fire",
+    "Pv": 56,
+    "MaxPv": 56,
+    "AttackPower": 12
+  }
+]
