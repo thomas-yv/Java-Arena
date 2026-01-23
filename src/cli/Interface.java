@@ -1,13 +1,20 @@
-//import java.util.Scanner;
+package cli;
 
 import java.util.List;
+import java.util.Scanner;
 
 class Data {
 
     static int width = 100;
+    static Scanner sc;
 }
 
 public class Interface {
+
+    public static void InitScanner() {
+        Scanner sc = new Scanner(System.in);
+        Data.sc = sc;
+    }
 
     public static void Clear() {
         System.out.print("\033[H\033[2J");

@@ -1,0 +1,265 @@
+[
+  {
+    "Name": "Health Potion",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Mana Potion",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Stamina Elixir",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Antidote",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Revival Potion",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Speed Potion",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Defense Elixir",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Strength Tonic",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+
+  {
+    "Name": "Poison Flask",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Paralysis Dart",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Sleep Powder",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Weakening Powder",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Confusion Gas",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Rage Serum",
+    "Type": "CONSUMABLE",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  },
+
+  {
+    "Name": "Healing Manual",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Fire Magic Tome",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Beginner Spellbook",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Advanced Combat Manual",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Monster Encyclopedia",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Alchemy Recipe Book",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Capture Techniques Guide",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Beast Taming Notes",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Survival Handbook",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Forbidden Grimoire",
+    "Type": "BOOK",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+
+  {
+    "Name": "Capture Orb",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Advanced Capture Orb",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Monster Trap",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Rope Trap",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Shock Net",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Monster Cage",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+  {
+    "Name": "Taming Flute",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": true
+  },
+
+  {
+    "Name": "Torch",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Tracking Compass",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Hunter's Whistle",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Lockpick Set",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Portable Anvil",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": true,
+    "IsUseableOnMonster": false,
+    "CanCaptureMonsters": false
+  },
+  {
+    "Name": "Monster Bait",
+    "Type": "TOOL",
+    "IsUseableOnPlayer": false,
+    "IsUseableOnMonster": true,
+    "CanCaptureMonsters": false
+  }
+]

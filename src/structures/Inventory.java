@@ -1,5 +1,14 @@
+package structures;
+
+import java.util.List;
+
 public class Inventory {
 
-    int Capacity;
-    Item[] items;
+    public int Capacity;
+    public List<Item> Items;
+
+    public Inventory(int capacity, List<Item> items) {
+        this.Capacity = capacity;
+        this.Items = items;
+    }
 }

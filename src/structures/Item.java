@@ -1,17 +1,19 @@
+package structures;
+
 class ItemType {
 
-    static final String Consumable = "consumable";
-    static final String Book = "book";
-    static final String Tool = "tool";
+    static final String Consumable = "CONSUMABLE";
+    static final String Book = "BOOK";
+    static final String Tool = "TOOL";
 }
 
 public class Item {
 
-    String Name;
-    ItemType Type;
-    Boolean IsUseableOnPlayer;
-    Boolean IsUseableOnMonster;
-    Boolean CanCaptureMonsters;
+    public String Name;
+    public ItemType Type;
+    public Boolean IsUseableOnPlayer;
+    public Boolean IsUseableOnMonster;
+    public Boolean CanCaptureMonsters;
 
     private Item(
         String name,

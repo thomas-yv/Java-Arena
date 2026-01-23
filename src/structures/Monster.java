@@ -1,18 +1,20 @@
+package structures;
+
 class MonsterType {
 
-    static final String Fire = "fire";
-    static final String Water = "water";
-    static final String Plant = "plant";
+    static final String Fire = "FIRE";
+    static final String Water = "WATER";
+    static final String Plant = "PLANT";
 }
 
 public class Monster {
 
-    String Name;
-    MonsterType Type;
-    MonsterType Weakness;
-    int Pv;
-    int MaxPv;
-    int AttackPower;
+    public String Name;
+    public MonsterType Type;
+    public MonsterType Weakness;
+    public int Pv;
+    public int MaxPv;
+    public int AttackPower;
 
     private Monster(
         String name,
