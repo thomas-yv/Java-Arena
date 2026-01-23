@@ -3,13 +3,13 @@ package cli;
 import java.util.List;
 import java.util.Scanner;
 
-class Data {
-
-    static int width = 100;
-    static Scanner sc;
-}
-
 public class Interface {
+
+    public class Data {
+
+        public static int width = 100;
+        public static Scanner sc;
+    }
 
     public static void InitScanner() {
         Scanner sc = new Scanner(System.in);
@@ -23,7 +23,8 @@ public class Interface {
 
     public static String Center(String text) {
         int len = text.length();
-        if (len >= Data.width) return text;
+        if (len >= Data.width)
+            return text;
 
         int padding = (Data.width - len) / 2;
 
@@ -31,24 +32,24 @@ public class Interface {
     }
 
     public static void printTable(
-        List<String> lines,
-        int padding,
-        boolean centerText,
-        boolean centerTable
-    ) {
+            List<String> lines,
+            int padding,
+            boolean centerText,
+            boolean centerTable) {
         int maxLen = 0;
 
         // Find longest line
         for (String s : lines) {
-            if (s.length() > maxLen) maxLen = s.length();
+            if (s.length() > maxLen)
+                maxLen = s.length();
         }
 
         int contentWidth = maxLen + padding * 2;
 
         // the hack is to remove 3 from the width for perfect centering (lol)
         String offset = centerTable
-            ? " ".repeat(((Data.width - contentWidth) - 3) / 2)
-            : "";
+                ? " ".repeat(((Data.width - contentWidth) - 3) / 2)
+                : "";
 
         // Top border
         System.out.println(offset + "╭" + "─".repeat(contentWidth) + "╮");
@@ -67,13 +68,12 @@ public class Interface {
             }
 
             System.out.println(
-                offset +
-                    "│" +
-                    " ".repeat(spaceLeft) +
-                    s +
-                    " ".repeat(spaceRight) +
-                    "│"
-            );
+                    offset +
+                            "│" +
+                            " ".repeat(spaceLeft) +
+                            s +
+                            " ".repeat(spaceRight) +
+                            "│");
         }
 
         // Bottom border
@@ -81,7 +81,7 @@ public class Interface {
     }
 
     public static void InitPrompt() {
-        //Scanner sc = new Scanner(System.in);
-        //String data = sc.nextLine();
+        // Scanner sc = new Scanner(System.in);
+        // String data = sc.nextLine();
     }
 }

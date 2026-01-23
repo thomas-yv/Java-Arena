@@ -1,7 +1,7 @@
 package game;
 
 import cli.Interface;
-import cli.Menu;
+import cli.menu.SavesMenu;
 import game.Game;
 import java.io.File;
 import java.time.LocalDateTime;
@@ -21,16 +21,11 @@ public class GameSave {
         List<String> listOfSaveNames = new ArrayList<>();
 
         for (int i = 0; i < saves.size(); i++) {
-            listOfSaveNames.add(
-                "%d. %s - %s".formatted(
-                    i + 1,
-                    saves.get(i).Name,
-                    saves.get(i).SavedWhen
-                )
-            );
+            Save save = saves.get(i);
+            listOfSaveNames.add("%d. %s - %s".formatted(i + 1, save.Name, save.SavedWhen));
         }
 
-        int saveToLoad = Menu.LoadASave(listOfSaveNames, null);
+        int saveToLoad = SavesMenu.LoadASave(listOfSaveNames, null);
         System.out.println(saveToLoad);
     }
 
@@ -51,19 +46,13 @@ public class GameSave {
                     String[] splittedSaveFile = file.getName().split(".csv");
                     String fileName = splittedSaveFile[0];
                     String[] splittedFileName = fileName.split("-");
-                    String saveName = splittedFileName[0],
-                        saveDate = splittedFileName[1],
-                        saveTime = splittedFileName[2];
+                    String saveName = splittedFileName[0], saveDate = splittedFileName[1],
+                            saveTime = splittedFileName[2];
 
-                    DateTimeFormatter formatter = DateTimeFormatter.ofPattern(
-                        "ddMMyyyy-HHmm"
-                    );
+                    DateTimeFormatter formatter = DateTimeFormatter.ofPattern("ddMMyyyy-HHmm");
 
                     try {
-                        LocalDateTime dateTime = LocalDateTime.parse(
-                            String.join("-", saveDate, saveTime),
-                            formatter
-                        );
+                        LocalDateTime dateTime = LocalDateTime.parse(String.join("-", saveDate, saveTime), formatter);
 
                         int day = dateTime.getDayOfMonth();
                         int month = dateTime.getMonthValue();
@@ -71,25 +60,14 @@ public class GameSave {
                         int hour = dateTime.getHour();
                         int minute = dateTime.getMinute();
 
-                        saves.add(
-                            new Save(
-                                saveName,
-                                "./saves/%s".formatted(
-                                    String.join("", fileName, ".csv")
-                                ),
-                                "%s/%s/%s %s:%s".formatted(
-                                    day,
-                                    month,
-                                    year,
-                                    hour,
-                                    minute
-                                )
-                            )
-                        );
-                    } catch (DateTimeParseException e) {}
+                        saves.add(new Save(saveName, "./saves/%s".formatted(String.join("", fileName, ".csv")),
+                                "%s/%s/%s %s:%s".formatted(day, month, year, hour, minute)));
+                    } catch (DateTimeParseException e) {
+                    }
                 }
             }
-        } catch (Exception e) {}
+        } catch (Exception e) {
+        }
 
         return saves;
     }

@@ -5,10 +5,22 @@ import java.util.List;
 public class Inventory {
 
     public int Capacity;
-    public List<Item> Items;
+    private List<Item> Items;
 
     public Inventory(int capacity, List<Item> items) {
         this.Capacity = capacity;
         this.Items = items;
+    }
+
+    public void AddItem(Item item) {
+        Items.add(item);
+    }
+
+    public void RemoveItem(int index) {
+        Items.remove(index);
+    }
+
+    public List<Item> GetContent() {
+        return Items;
     }
 }

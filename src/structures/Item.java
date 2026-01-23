@@ -15,13 +15,8 @@ public class Item {
     public Boolean IsUseableOnMonster;
     public Boolean CanCaptureMonsters;
 
-    private Item(
-        String name,
-        ItemType type,
-        Boolean isUseableOnPlayer,
-        Boolean isUseableOnMonster,
-        Boolean canCaptureMonsters
-    ) {
+    public Item(String name, ItemType type, Boolean isUseableOnPlayer, Boolean isUseableOnMonster,
+            Boolean canCaptureMonsters) {
         this.Name = name;
         this.Type = type;
         this.IsUseableOnPlayer = isUseableOnPlayer;

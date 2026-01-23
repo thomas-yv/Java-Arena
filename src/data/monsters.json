@@ -1,6 +1,6 @@
 [
   {
-    "Name": "Emmanuel Baguette Macron",
+    "Name": "Pyroclaste",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 57,
@@ -8,7 +8,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Napoléon Fromage",
+    "Name": "AbyssalTide",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 63,
@@ -16,7 +16,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Jean-Claude Croissant",
+    "Name": "VerdantWarden",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 49,
@@ -24,7 +24,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "LePâtéSurprise",
+    "Name": "FlameSovereign",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 72,
@@ -32,7 +32,7 @@
     "AttackPower": 18
   },
   {
-    "Name": "François Baguettine",
+    "Name": "OceanOracle",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 55,
@@ -40,7 +40,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Camembert Invincible",
+    "Name": "GroveTitan",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 60,
@@ -48,7 +48,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Eiffel Dévastateur",
+    "Name": "InfernoRift",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 50,
@@ -56,7 +56,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Vin Rouge Splash",
+    "Name": "TsunamiWraith",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 67,
@@ -64,7 +64,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Escargot Ninja",
+    "Name": "SylvanShade",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 53,
@@ -72,7 +72,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Baguettonator",
+    "Name": "CinderKnight",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 48,
@@ -80,7 +80,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "Monsieur Fromage",
+    "Name": "LeviathanPulse",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 61,
@@ -88,7 +88,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Citronade Royale",
+    "Name": "BloomAegis",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 59,
@@ -96,7 +96,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Croque-Macron",
+    "Name": "EmberVortex",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 70,
@@ -104,7 +104,7 @@
     "AttackPower": 17
   },
   {
-    "Name": "Benoît Le Splash",
+    "Name": "NautilusMyst",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 54,
@@ -112,7 +112,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Lardon des Champs",
+    "Name": "ThornSentinel",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 62,
@@ -120,7 +120,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Paté de Feu",
+    "Name": "BlazeDominion",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 65,
@@ -128,7 +128,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Moulin à Blou",
+    "Name": "AquaSpecter",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 58,
@@ -136,7 +136,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Fromagix le Terrible",
+    "Name": "RootRevenant",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 51,
@@ -144,7 +144,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "Baguettacle Mortel",
+    "Name": "SolarisFury",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 66,
@@ -152,7 +152,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Vinodé Suprême",
+    "Name": "TideBreaker",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 69,
@@ -160,7 +160,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Escarglow Maléfique",
+    "Name": "VineWarden",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 56,
@@ -168,7 +168,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Camembertix Le Grand",
+    "Name": "AshenReign",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 52,
@@ -176,7 +176,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Napoléonade Funeste",
+    "Name": "MaelstromRune",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 64,
@@ -184,7 +184,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Patissourire Fatal",
+    "Name": "PetalHex",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 60,
@@ -192,7 +192,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Baguettrix Sauvage",
+    "Name": "Pyrothrone",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 55,
@@ -200,7 +200,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Château Splashy",
+    "Name": "CoralWarden",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 63,
@@ -208,7 +208,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Fromagron Délicieux",
+    "Name": "BrambleRift",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 57,
@@ -216,7 +216,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Éclairon Le Terrifiant",
+    "Name": "InfernalAegis",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 68,
@@ -224,7 +224,7 @@
     "AttackPower": 17
   },
   {
-    "Name": "Vinoré du Sud",
+    "Name": "OceanWraith",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 59,
@@ -232,7 +232,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Lardinois Éternel",
+    "Name": "ForestSovereign",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 61,
@@ -240,7 +240,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Baguettron Le Magnifique",
+    "Name": "PyroVanguard",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 54,
@@ -248,7 +248,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Fromagelot Impérial",
+    "Name": "AquaSeraph",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 66,
@@ -256,7 +256,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Patatouille Royale",
+    "Name": "LeafReaper",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 53,
@@ -264,7 +264,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "Croissantho Sublime",
+    "Name": "Emberstorm",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 69,
@@ -272,7 +272,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Macaronade Fatal",
+    "Name": "TideShard",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 56,
@@ -280,7 +280,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Escarglisse Diabolique",
+    "Name": "ThornCrown",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 58,
@@ -288,7 +288,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Eiffelor Imposant",
+    "Name": "CinderWraith",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 62,
@@ -296,7 +296,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Brieton Mystique",
+    "Name": "RainboundMystic",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 64,
@@ -304,7 +304,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "Bourgulon Fromagé",
+    "Name": "MossOracle",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 55,
@@ -312,7 +312,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "PantofeuX Sanguin",
+    "Name": "EmberReaver",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 61,
@@ -320,7 +320,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "ViveLeCroque Suprême",
+    "Name": "AquaEclipse",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 59,
@@ -328,7 +328,7 @@
     "AttackPower": 14
   },
   {
-    "Name": "Citronator Fatidique",
+    "Name": "ThornBane",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 52,
@@ -336,7 +336,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "Croqueur Maléfique",
+    "Name": "PyroShatter",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 67,
@@ -344,7 +344,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Benoît Splashy Funeste",
+    "Name": "TidalFang",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 53,
@@ -352,7 +352,7 @@
     "AttackPower": 11
   },
   {
-    "Name": "Lardivert Démoniaque",
+    "Name": "VerdantNova",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 60,
@@ -360,7 +360,7 @@
     "AttackPower": 13
   },
   {
-    "Name": "Patéflare Suprême",
+    "Name": "InfernoAstra",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 65,
@@ -368,7 +368,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "MoulinBlouX Maléfique",
+    "Name": "OceanusRift",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 57,
@@ -376,7 +376,7 @@
     "AttackPower": 12
   },
   {
-    "Name": "Fromagixor du Chaos",
+    "Name": "Leafstorm",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 51,
@@ -384,7 +384,7 @@
     "AttackPower": 10
   },
   {
-    "Name": "Baguettronic Extrême",
+    "Name": "PyroNexus",
     "Type": "FIRE",
     "Weakness": "WATER",
     "Pv": 66,
@@ -392,7 +392,7 @@
     "AttackPower": 15
   },
   {
-    "Name": "VinodéX Terrifiant",
+    "Name": "AquaTyrant",
     "Type": "WATER",
     "Weakness": "PLANT",
     "Pv": 69,
@@ -400,7 +400,7 @@
     "AttackPower": 16
   },
   {
-    "Name": "Escarglowy Fatal",
+    "Name": "GroveSpecter",
     "Type": "PLANT",
     "Weakness": "FIRE",
     "Pv": 56,

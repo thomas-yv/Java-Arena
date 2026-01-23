@@ -1,5 +1,5 @@
 import cli.Interface;
-import cli.Menu;
+import cli.menu.Menu;
 
 public class Main {
 

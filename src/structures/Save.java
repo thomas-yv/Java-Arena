@@ -11,4 +11,8 @@ public class Save {
         this.Path = path;
         this.SavedWhen = savedWhen;
     }
+
+    public Save GetSave() {
+        return this;
+    }
 }

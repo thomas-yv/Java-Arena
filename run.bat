@@ -2,18 +2,30 @@
 setlocal enabledelayedexpansion
 chcp 65001
 
-:: Create target directory if it doesn't exist
-if not exist "target" mkdir "target"
+:: CONFIG
+set LIB_DIR=lib
+set TARGET_DIR=target
+set SRC_DIR=src
 
-:: List every java files to compile
-(for /r "src" %%f in (*.java) do (
+:: Avoid no target folder
+if not exist "%TARGET_DIR%" mkdir "%TARGET_DIR%"
+
+:: List every java file to compile
+(for /r "%SRC_DIR%" %%f in (*.java) do (
     set "filepath=%%f"
     set "filepath=!filepath:\=/!"
     echo "!filepath!"
 )) > sources.txt
 
+:: Build classpath from libs
+set CP=.
+
+for %%f in (%LIB_DIR%\*.jar) do (
+    set CP=!CP!;%%f
+)
+
 :: Compile java files
-javac -d target @sources.txt
+javac -cp "!CP!" -d "%TARGET_DIR%" @sources.txt
 
 :: Check for any error
 if %errorlevel% neq 0 (
@@ -22,6 +34,8 @@ if %errorlevel% neq 0 (
     exit /b %errorlevel%
 )
 
-:: Clean and run
+:: Clean sources list
 del sources.txt
-java -cp target Main
+
+:: Run the program with classpath including libs
+java -cp "%TARGET_DIR%!CP:~1!" Main
