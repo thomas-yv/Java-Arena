@@ -1,10 +1,7 @@
 package structures;
 
-class ItemType {
-
-    static final String Consumable = "CONSUMABLE";
-    static final String Book = "BOOK";
-    static final String Tool = "TOOL";
+enum ItemType {
+    CONSUMABLE, BOOK, TOOL;
 }
 
 public class Item {

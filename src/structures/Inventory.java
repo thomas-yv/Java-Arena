@@ -12,6 +12,10 @@ public class Inventory {
         this.Items = items;
     }
 
+    public int Size() {
+        return this.Items.size();
+    }
+
     public void AddItem(Item item) {
         Items.add(item);
     }

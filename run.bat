@@ -38,4 +38,4 @@ if %errorlevel% neq 0 (
 del sources.txt
 
 :: Run the program with classpath including libs
-java -cp "%TARGET_DIR%!CP:~1!" Main
+java -cp "%TARGET_DIR%!CP:~1!" Main %*

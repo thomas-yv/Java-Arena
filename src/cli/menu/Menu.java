@@ -4,6 +4,7 @@ import game.Game;
 import game.GameSave;
 import java.util.List;
 import cli.Interface;
+import structures.Item;
 import structures.Save;
 
 public class Menu {
@@ -11,7 +12,8 @@ public class Menu {
     public static void WhatToDo(String pastErrorMsg) {
         System.out.println(Interface.Center("%s, que souhaites-tu faire ?".formatted(Game.GameData.Player.Name)));
 
-        Interface.printTable(List.of("1. Combattre", "2. Fouiller le grenier", "3. Sauvegarder"), 1, false, true);
+        Interface.printTable(List.of("1. Combattre", "2. Fouiller le grenier (Coût : 10 crédit)", "3. Sauvegarder"), 1,
+                false, true);
 
         if (Interface.Data.sc == null) {
             Interface.InitScanner();
@@ -34,20 +36,32 @@ public class Menu {
                 break;
             case 2:
                 Interface.Clear();
-                System.out.println("ok");
+
+                if (Game.GameData.Player.Balance.getAmount() >= 10) {
+                    if (Game.GameData.Player.Inventory.Capacity > Game.GameData.Player.Inventory.Size()) {
+                        Game.GameData.Player.Balance.remove(10);
+
+                        Item item = Attic.SearchItem();
+                        Game.GameData.Player.Inventory.AddItem(item);
+                    } else {
+                        WhatToDo("Il n'y a plus de place dans votre inventaire.");
+                    }
+                } else {
+                    WhatToDo("Crédit insuffisant.");
+                }
+
                 break;
             case 3:
                 Interface.Clear();
-                System.out.println("ok");
                 break;
             default:
                 Interface.Clear();
-                WhatToDo("Input is invalid (out of scope)");
+                WhatToDo("Entrée invalide");
                 break;
             }
         } catch (Exception e) {
             Interface.Clear();
-            WhatToDo("Input is invalid (must be Integer)");
+            WhatToDo("Entrée invalide (numéro seulement)");
             return;
         }
     }
@@ -131,17 +145,17 @@ public class Menu {
                         ⠜⠀⠀⠀⠀⡘⠀⠀⢃⠸⡎⠟⣼⢱⣳⡿⠗⠒⡠⣾⣍⠻⣷⣌⠞⠻⣷⣤⠝⠉⣉⡉⠒⢬⣋⠤⠓⣞⠉⠩⠭⠍⢑⠛⠦⡠⢚⡄⠘⠀⠈⡿⢁⣤⠼⠊⠚⠤⣄⠀⡀⠈⠣⡔⢊⡡⠐⠁⠀⣰⣧⣤⣈⣠⠊⠀⢀
                         ⠀⢀⣢⣔⡢⠁⠀⠀⠁⠦⣑⣀⢀⣉⣁⣤⢰⣎⠑⡈⢿⣦⡈⠻⣷⣄⢨⠃⢀⢀⣙⢔⣢⠈⡆⠂⢉⠀⠀⠀⠠⠄⣀⠈⠒⢌⠻⣧⠀⡆⠞⢀⣾⠃⠔⣶⢶⣦⡀⠑⡉⡅⢠⠸⡥⢀⡈⠄⢊⠇⣿⣿⡟⠁⠀⡠⠋
                         """);
-                System.out.println("Thank you for playing, goodbye!");
+                System.out.println("Merci d'avoir joué, bisous");
                 System.exit(0);
                 break;
             default:
                 Interface.Clear();
-                displayStartupSelectionMenu("Input is invalid (out of scope)");
+                displayStartupSelectionMenu("Entrée invalide");
                 break;
             }
         } catch (Exception e) {
             Interface.Clear();
-            displayStartupSelectionMenu("Input is invalid (must be Integer)");
+            displayStartupSelectionMenu("Entrée invalide (numéro seulement)");
             return;
         }
 

@@ -7,7 +7,7 @@ public class Player extends Inventory {
     public String Name;
     public Balance Balance;
     public Inventory Inventory;
-    public String EquipName;
+    public String SquadName;
     public Squad Squad;
 
     public class Balance {
@@ -23,6 +23,15 @@ public class Player extends Inventory {
 
         public void add(int amount) {
             this.value += amount;
+        }
+
+        public boolean remove(int amount) {
+            if (this.value < amount) {
+                return false;
+            }
+
+            this.value -= amount;
+            return true;
         }
 
         public int getAmount() {
@@ -60,7 +69,8 @@ public class Player extends Inventory {
         super(30, null);
 
         this.Name = name;
+        this.SquadName = squadName;
         this.Balance = new Balance(balanceAmount);
-        this.Squad = null;
+        this.Squad = new Squad(null);
     }
 }
