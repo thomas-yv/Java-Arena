@@ -20,8 +20,8 @@ public class Game {
 
     public static void StartNewGame() {
         Interface.Clear();
-        String playerName = PlayerMenu.NewPlayer(null);
-        String equipName = PlayerMenu.NameYourEquip(null);
+        String playerName = PlayerMenu.NameYourPlayer(null);
+        String equipName = PlayerMenu.NameYourSquad(null);
 
         GameData.Player = new Player(playerName, 100, equipName);
         GameData.Player.Squad.set(Squad.Pick());

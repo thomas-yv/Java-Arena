@@ -1,8 +1,9 @@
 package structures;
 
+import java.util.ArrayList;
 import java.util.List;
 
-public class Player extends Inventory {
+public class Player {
 
     public String Name;
     public Balance Balance;
@@ -65,12 +66,11 @@ public class Player extends Inventory {
     }
 
     public Player(String name, int balanceAmount, String squadName) {
-        // Init inventory
-        super(30, null);
 
         this.Name = name;
         this.SquadName = squadName;
         this.Balance = new Balance(balanceAmount);
+        this.Inventory = new Inventory(30, new ArrayList<>());
         this.Squad = new Squad(null);
     }
 }

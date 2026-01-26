@@ -1,6 +1,7 @@
 package cli.menu;
 
 import game.Game;
+import game.Game.GameData;
 import game.GameSave;
 import java.util.List;
 import cli.Interface;
@@ -12,8 +13,8 @@ public class Menu {
     public static void WhatToDo(String pastErrorMsg) {
         System.out.println(Interface.Center("%s, que souhaites-tu faire ?".formatted(Game.GameData.Player.Name)));
 
-        Interface.printTable(List.of("1. Combattre", "2. Fouiller le grenier (Coût : 10 crédit)", "3. Sauvegarder"), 1,
-                false, true);
+        Interface.printTable(List.of("1. Combattre", "2. Fouiller le grenier (Coût : 10 crédit)",
+                "3. Voir l'inventaire", "4. Sauvegarder"), 1, false, true);
 
         if (Interface.Data.sc == null) {
             Interface.InitScanner();
@@ -43,16 +44,34 @@ public class Menu {
 
                         Item item = Attic.SearchItem();
                         Game.GameData.Player.Inventory.AddItem(item);
+
+                        try {
+                            Thread.sleep(2000);
+                        } catch (Exception e) {
+                        }
+
+                        Interface.Clear();
+                        WhatToDo(null);
                     } else {
+                        Interface.Clear();
                         WhatToDo("Il n'y a plus de place dans votre inventaire.");
                     }
                 } else {
+                    Interface.Clear();
                     WhatToDo("Crédit insuffisant.");
                 }
 
                 break;
             case 3:
                 Interface.Clear();
+                Inventory.Open();
+                Interface.Clear();
+
+                WhatToDo(pastErrorMsg);
+                break;
+            case 4:
+                Interface.Clear();
+                GameSave.SaveGame("MySaveTest");
                 break;
             default:
                 Interface.Clear();
@@ -61,6 +80,7 @@ public class Menu {
             }
         } catch (Exception e) {
             Interface.Clear();
+            System.out.println(e);
             WhatToDo("Entrée invalide (numéro seulement)");
             return;
         }
