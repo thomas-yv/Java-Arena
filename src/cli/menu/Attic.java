@@ -8,6 +8,7 @@ import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 
 import cli.Interface;
+import game.Formatters;
 import game.Game.GameData;
 import structures.Item;
 
@@ -42,11 +43,10 @@ public class Attic {
             try {
                 FileReader reader = new FileReader("./src/data/items.json");
 
-                Gson gson = new Gson();
                 Type itemListType = new TypeToken<List<Item>>() {
                 }.getType();
 
-                List<Item> items = gson.fromJson(reader, itemListType);
+                List<Item> items = Formatters.gson.fromJson(reader, itemListType);
                 GameData.ItemsData = items;
             } catch (Exception e) {
                 System.out.println(e);

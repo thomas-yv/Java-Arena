@@ -24,6 +24,10 @@ public class Inventory {
         Items.remove(index);
     }
 
+    public void SetItems(List<Item> items) {
+        this.Items = items;
+    }
+
     public List<Item> GetContent() {
         return Items;
     }

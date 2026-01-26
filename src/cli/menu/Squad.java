@@ -11,6 +11,7 @@ import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 
 import cli.Interface;
+import game.Formatters;
 import game.Game;
 import game.Game.GameData;
 import structures.Monster;
@@ -47,11 +48,10 @@ public class Squad {
             try {
                 FileReader reader = new FileReader("./src/data/monsters.json");
 
-                Gson gson = new Gson();
                 Type monsterListType = new TypeToken<List<Monster>>() {
                 }.getType();
 
-                List<Monster> monsters = gson.fromJson(reader, monsterListType);
+                List<Monster> monsters = Formatters.gson.fromJson(reader, monsterListType);
                 GameData.MonstersData = monsters;
             } catch (Exception e) {
                 System.out.println("An error occurred while trying to access monsters data, verify your files.");

@@ -1,8 +1,9 @@
 package cli.menu;
 
 import game.Game;
-import game.Game.GameData;
 import game.GameSave;
+import game.Game.GameData;
+
 import java.util.List;
 import cli.Interface;
 import structures.Item;
@@ -71,7 +72,10 @@ public class Menu {
                 break;
             case 4:
                 Interface.Clear();
-                GameSave.SaveGame("MySaveTest");
+                String saveName = GameSave.SaveGame(GameData.currentSaveName, false);
+
+                Interface.Clear();
+                WhatToDo("Le jeu a été sauvegardé avec le nom %s".formatted(saveName));
                 break;
             default:
                 Interface.Clear();
@@ -80,21 +84,21 @@ public class Menu {
             }
         } catch (Exception e) {
             Interface.Clear();
+
             System.out.println(e);
             WhatToDo("Entrée invalide (numéro seulement)");
             return;
         }
     }
 
-    private static void displayStartupSelectionMenu(String pastErrorMsg) {
+    private static void DisplayStartupSelectionMenu(String pastErrorMsg) {
         if (pastErrorMsg != null) {
             Interface.printTable(List.of("JAVA ARENA"), 1, true, true);
         }
 
         List<Save> saves = GameSave.GetSaves();
 
-        Interface.printTable(
-                List.of("Menu", "", "1. %s".formatted(saves.isEmpty() ? "New game" : "Continue game"), "2. Exit"), 1,
+        Interface.printTable(List.of("1. %s".formatted(saves.isEmpty() ? "New game" : "Continue game"), "2. Exit"), 1,
                 false, true);
 
         if (Interface.Data.sc == null) {
@@ -115,12 +119,32 @@ public class Menu {
             case 1:
                 Interface.Clear();
 
-                Game.StartNewGame();
+                if (saves.isEmpty()) {
+                    Game.StartNewGame();
+                } else {
+                    int response = GameSave.LoadSave();
 
-                /*
-                 * if (saves.isEmpty()) { Game.StartNewGame(); } else {
-                 * GameSave.LoadSave(saves); }
-                 */
+                    switch (response) {
+                    case -1:
+                        Interface.Clear();
+                        Game.StartNewGame();
+                        break;
+
+                    case 1:
+                        Interface.Clear();
+                        WhatToDo(null);
+                        break;
+                    case 0:
+                        Interface.Clear();
+                        DisplayStartupSelectionMenu(
+                                "Impossible de charger cette sauvegarde, la sauvegarde contient une erreur.");
+                        break;
+                    default:
+                        Interface.Clear();
+                        // Startup();
+                        break;
+                    }
+                }
                 break;
             case 2:
                 Interface.Clear();
@@ -170,12 +194,12 @@ public class Menu {
                 break;
             default:
                 Interface.Clear();
-                displayStartupSelectionMenu("Entrée invalide");
+                DisplayStartupSelectionMenu("Entrée invalide");
                 break;
             }
         } catch (Exception e) {
             Interface.Clear();
-            displayStartupSelectionMenu("Entrée invalide (numéro seulement)");
+            DisplayStartupSelectionMenu("Entrée invalide (numéro seulement)");
             return;
         }
 
@@ -190,6 +214,6 @@ public class Menu {
         System.out.println(Interface.Center("The best Arena Game in the world!!!"));
         System.out.println();
 
-        displayStartupSelectionMenu(null);
+        DisplayStartupSelectionMenu(null);
     }
 }

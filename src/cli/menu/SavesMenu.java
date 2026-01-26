@@ -10,7 +10,7 @@ public class SavesMenu {
         System.out.println();
         System.out.println(Interface.Center("Load a save"));
         System.out.println();
-        Interface.printTable(listOfSaveNames, 1, true, true);
+        Interface.printTable(listOfSaveNames, 1, false, true);
 
         if (Interface.Data.sc == null) {
             Interface.InitScanner();
@@ -27,13 +27,22 @@ public class SavesMenu {
             int i = Integer.parseInt(input);
             if (i < 0) {
                 Interface.Clear();
-                return LoadASave(listOfSaveNames, "Input is invalid (cannot be negative)");
+                return LoadASave(listOfSaveNames, "Entrée invalide");
             }
 
-            return i;
+            if (i == listOfSaveNames.size()) {
+                return -1;
+            }
+
+            if (i > listOfSaveNames.size() - 1) {
+                Interface.Clear();
+                return LoadASave(listOfSaveNames, "Entrée invalide");
+            }
+
+            return i - 1;
         } catch (Exception e) {
             Interface.Clear();
-            return LoadASave(listOfSaveNames, "Input is invalid (must be Integer)");
+            return LoadASave(listOfSaveNames, "Entrée invalide (numéro seulement)");
         }
     }
 }

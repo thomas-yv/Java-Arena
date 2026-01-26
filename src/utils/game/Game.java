@@ -16,6 +16,7 @@ public class Game {
         public static Player Player;
         public static List<Monster> MonstersData;
         public static List<Item> ItemsData;
+        public static String currentSaveName;
     }
 
     public static void StartNewGame() {
@@ -28,6 +29,9 @@ public class Game {
 
         try {
             Thread.sleep(2000);
+
+            String saveName = GameSave.SaveGame("Auto", true);
+            GameData.currentSaveName = saveName;
 
             Interface.Clear();
             Menu.WhatToDo(null);
