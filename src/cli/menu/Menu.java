@@ -72,7 +72,7 @@ public class Menu {
                 break;
             case 4:
                 Interface.Clear();
-                String saveName = GameSave.SaveGame(GameData.currentSaveName, false);
+                String saveName = GameSave.SaveGame(false);
 
                 Interface.Clear();
                 WhatToDo("Le jeu a été sauvegardé avec le nom %s".formatted(saveName));
@@ -141,7 +141,7 @@ public class Menu {
                         break;
                     default:
                         Interface.Clear();
-                        // Startup();
+                        Startup();
                         break;
                     }
                 }

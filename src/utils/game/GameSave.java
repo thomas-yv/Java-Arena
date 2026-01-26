@@ -29,18 +29,16 @@ class SaveStructure {
     String SquadName;
     String SquadDataEncoded;
     SquadSave SquadData;
-    int InventoryCapacity;
-    String InventoryItemsEncoded;
-    ItemSave InventoryItems;
+    String InventoryEncoded;
+    InventorySave Inventory;
 
     public SaveStructure(String playerName, int playerBalance, String squadName, String squadDataEncoded,
-            int inventoryCapacity, String inventoryItemsEncoded) {
+            String inventoryEncoded) {
         this.PlayerName = playerName;
         this.PlayerBalance = playerBalance;
         this.SquadName = squadName;
         this.SquadDataEncoded = squadDataEncoded;
-        this.InventoryCapacity = inventoryCapacity;
-        this.InventoryItemsEncoded = inventoryItemsEncoded;
+        this.InventoryEncoded = inventoryEncoded;
     }
 }
 
@@ -50,7 +48,7 @@ class SquadSave {
 }
 
 // Wrapper for inventory in save
-class ItemSave {
+class InventorySave {
     int Capacity;
     List<Item> Items;
 }
@@ -74,14 +72,18 @@ public class GameSave {
 
         int saveIndexToLoad = SavesMenu.LoadASave(listOfSaveNames, null);
 
+        // Send -1 if user selected new game
+        if (saveIndexToLoad == -1)
+            return saveIndexToLoad;
+
         try {
             Save selectedSave = saves.get(saveIndexToLoad);
             SaveStructure save = GetSaveData(selectedSave.Path);
 
             Game.GameData.Player = new Player(save.PlayerName, save.PlayerBalance, save.SquadName);
             Game.GameData.Player.Squad.set(save.SquadData.monsterSquadList);
-            Game.GameData.Player.Inventory.Capacity = save.InventoryCapacity;
-            Game.GameData.Player.Inventory.SetItems(save.InventoryItems.Items);
+            Game.GameData.Player.Inventory.Capacity = save.Inventory.Capacity;
+            Game.GameData.Player.Inventory.SetItems(save.Inventory.Items);
             GameData.currentSaveName = selectedSave.FullName;
 
             return 1;
@@ -118,12 +120,11 @@ public class GameSave {
 
             SaveStructure saveData = new SaveStructure(parts[0], Integer.parseInt(parts[1]), parts[2],
                     new String(Base64.getDecoder().decode(parts[3]), StandardCharsets.UTF_8),
-                    Integer.parseInt(parts[4]),
                     new String(Base64.getDecoder().decode(parts[5]), StandardCharsets.UTF_8));
 
             // Set decoded data into the structure
             saveData.SquadData = Formatters.gson.fromJson(saveData.SquadDataEncoded, SquadSave.class);
-            saveData.InventoryItems = Formatters.gson.fromJson(saveData.InventoryItemsEncoded, ItemSave.class);
+            saveData.Inventory = Formatters.gson.fromJson(saveData.InventoryEncoded, InventorySave.class);
 
             return saveData;
         } catch (Exception e) {
@@ -177,7 +178,7 @@ public class GameSave {
         return saves;
     }
 
-    public static String SaveGame(String saveName, boolean isNew) {
+    public static String SaveGame(boolean isNew) {
         List<String> headers = List.of("PlayerName", "PlayerBalance", "SquadName", "SquadData", "InventoryCapacity",
                 "InventoryItems");
         List<List<String>> data = new ArrayList<>();
@@ -196,11 +197,13 @@ public class GameSave {
                 encodedSquadData, String.valueOf(GameData.Player.Inventory.Capacity), encodedInventoryItems));
 
         // Get current Date & Time with save format if it's a new save
+        String saveName = "Auto_save";
         if (isNew) {
             DateTimeFormatter formatter = DateTimeFormatter.ofPattern(SaveData.DateTimeFormat);
             String currentDate = LocalDateTime.now().format(formatter);
 
             saveName = "%s-%s".formatted(saveName, currentDate);
+            Game.GameData.currentSaveName = saveName;
         } else {
             if (!Game.GameData.currentSaveName.isBlank() || !Game.GameData.currentSaveName.isEmpty()) {
                 saveName = GameData.currentSaveName;

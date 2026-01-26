@@ -30,8 +30,8 @@ public class Game {
         try {
             Thread.sleep(2000);
 
-            String saveName = GameSave.SaveGame("Auto", true);
-            GameData.currentSaveName = saveName;
+            String saveName = GameSave.SaveGame(true);
+            Game.GameData.currentSaveName = saveName;
 
             Interface.Clear();
             Menu.WhatToDo(null);
