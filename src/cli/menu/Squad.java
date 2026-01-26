@@ -20,7 +20,7 @@ public class Squad {
     public static List<Monster> Pick() {
         List<Monster> monsters = new ArrayList<>();
 
-        for (int i = 0; i < 1; i++) { // TODO: PUT BACK TO 100 IN PROD
+        for (int i = 0; i < 100; i++) { // TODO: PUT BACK TO 100 IN PROD
             try {
                 Interface.Clear();
                 monsters = GenerateRandomMonsters(3, true);

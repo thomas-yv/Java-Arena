@@ -16,7 +16,7 @@ public class Attic {
     public static Item SearchItem() {
         Item item = null;
 
-        for (int i = 0; i < 1; i++) { // TODO: PUT BACK TO 100 IN PROD
+        for (int i = 0; i < 100; i++) { // TODO: PUT BACK TO 100 IN PROD
             try {
                 Interface.Clear();
                 System.out.println(Interface.Center("Vous cherchez dans le grenier et vous tombez sur..."));
